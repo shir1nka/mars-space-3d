@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "courses": "Kurslar",
+    "rating": "Reyting",
+    "shop": "Do'kon",
+    "blog": "Blog"
+  },
+  "auth": {
+    "welcome": "Xush kelibsiz",
+    "subtitle": "Mars Spacega kiring",
+    "phone": "Telefon",
+    "password": "Parol",
+    "login": "Kirish",
+    "signup": "Ro'yxatdan o'tish",
+    "noAccount": "Hisobingiz yo'qmi?",
+    "hasAccount": "Hisobingiz bormi?",
+    "firstName": "Ism",
+    "lastName": "Familiya",
+    "createAccount": "Akkount yaratish"
+  },
+  "home": {
+    "title": "Bosh sahifa",
+    "currentCourse": "Joriy kurs",
+    "noActiveCourses": "Faol kurslar yo'q",
+    "streak": "Streak",
+    "days": "kun",
+    "level": "Daraja"
+  },
+  "courses": {
+    "title": "Mening kurslarim",
+    "empty": "Kurslar hali qo'shilmagan"
+  },
+  "rating": {
+    "title": "Reyting",
+    "empty": "Reyting tez orada paydo bo'ladi"
+  },
+  "shop": {
+    "title": "Do'kon",
+    "empty": "Tovarlar tez orada paydo bo'ladi"
+  },
+  "blog": {
+    "title": "Blog",
+    "empty": "Yangiliklar tez orada paydo bo'ladi"
+  },
+  "chat": {
+    "placeholder": "Marsianaga yozing...",
+    "online": "onlayn",
+    "typing": "Yozmoqda..."
+  },
+  "premium": "Premium",
+  "notFound": "Sahifa topilmadi",
+  "goHome": "Bosh sahifaga"
+}

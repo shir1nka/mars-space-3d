@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "home": "Главная",
+    "courses": "Курсы",
+    "rating": "Рейтинг",
+    "shop": "Магазин",
+    "blog": "Блог"
+  },
+  "auth": {
+    "welcome": "Добро пожаловать",
+    "subtitle": "Войдите в Mars Space",
+    "phone": "Телефон",
+    "password": "Пароль",
+    "login": "Войти",
+    "signup": "Регистрация",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "createAccount": "Создать аккаунт"
+  },
+  "home": {
+    "title": "Главная",
+    "currentCourse": "Текущий курс",
+    "noActiveCourses": "Нет активных курсов",
+    "streak": "Streak",
+    "days": "дней",
+    "level": "Уровень"
+  },
+  "courses": {
+    "title": "Мои курсы",
+    "empty": "Курсы пока не добавлены"
+  },
+  "rating": {
+    "title": "Рейтинг",
+    "empty": "Рейтинг скоро появится"
+  },
+  "shop": {
+    "title": "Магазин",
+    "empty": "Товары скоро появятся"
+  },
+  "blog": {
+    "title": "Блог",
+    "empty": "Новости скоро появятся"
+  },
+  "chat": {
+    "placeholder": "Напиши Марсиане...",
+    "online": "в сети",
+    "typing": "Печатает..."
+  },
+  "premium": "Premium",
+  "notFound": "Страница не найдена",
+  "goHome": "На главную"
+}
